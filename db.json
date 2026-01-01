@@ -1,0 +1,624 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "email": "teacher@edu.com",
+      "password": "teacher123",
+      "name": "Jane Teacher"
+    },
+    {
+      "id": "62a8",
+      "email": "ayatsaber074@gmail.com",
+      "password": "123456",
+      "name": "ayat"
+    },
+    {
+      "id": "d5e1",
+      "email": "ayatsaber123@gmail.com",
+      "password": "123456",
+      "name": "ayat saber "
+    },
+    {
+      "id": "8833",
+      "email": "ayat@gmail.com",
+      "password": "789456",
+      "name": "ayat"
+    },
+    {
+      "id": "a64e",
+      "email": "ahemedali45@gmail.com",
+      "password": "123456",
+      "name": "ali",
+      "role": "user"
+    },
+    {
+      "id": "f9d5",
+      "email": "hassan@gmail.com",
+      "password": "147258",
+      "name": "hassan abdullah",
+      "role": "user"
+    },
+    {
+      "id": "acd4",
+      "email": "yasmeen@gmail.com",
+      "password": "147258",
+      "name": "yasmeen",
+      "role": "user"
+    },
+    {
+      "id": "bc5f",
+      "email": "Admin@gmail.com",
+      "password": "123456",
+      "name": "ayat",
+      "role": "user"
+    },
+    {
+      "id": "60ec",
+      "email": "Ahmedd@gmail.com",
+      "password": "123456",
+      "name": "Ahmed",
+      "role": "user"
+    },
+    {
+      "id": "9eea",
+      "email": "Alii@gmail.com",
+      "password": "123456",
+      "name": "Ali",
+      "role": "user"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Emma Johnson",
+      "Ar_name": "إيما جونسون",
+      "grade": "A",
+      "attendance": 95,
+      "gpa": 3.8,
+      "email": "emma.j@school.edu",
+      "class": "10A"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Williams",
+      "Ar_name": "سارة ويليامز",
+      "grade": "A-",
+      "attendance": 98,
+      "gpa": 3.7,
+      "email": "sarah.w@school.edu",
+      "class": "10B"
+    },
+    {
+      "id": "4",
+      "name": "James Brown",
+      "Ar_name": "جيمس براون",
+      "grade": "B",
+      "attendance": 88,
+      "gpa": 3.2,
+      "email": "james.b@school.edu",
+      "class": "10B"
+    },
+    {
+      "id": "5",
+      "name": "Olivia Davis",
+      "Ar_name": "أوليفيا ديفيس",
+      "grade": "A+",
+      "attendance": 99,
+      "gpa": 4,
+      "email": "olivia.d@school.edu",
+      "class": "10C"
+    },
+    {
+      "id": "6",
+      "name": "Noah Martinez",
+      "Ar_name": "نوح مارتينيز",
+      "grade": "B+",
+      "attendance": 90,
+      "gpa": 3.4,
+      "email": "noah.m@school.edu",
+      "class": "10C"
+    },
+    {
+      "name": "hassan",
+      "Ar_name": "حسن",
+      "grade": "C-",
+      "class": "10C",
+      "attendance": 20,
+      "gpa": 2.2,
+      "email": "ahmed@gmail.com",
+      "id": "S009"
+    },
+    {
+      "name": "ayat",
+      "Ar_name": "ايات",
+      "grade": "C",
+      "class": "11B",
+      "attendance": 70,
+      "gpa": 2.6,
+      "email": "",
+      "id": "S010"
+    },
+    {
+      "id": "c8b6",
+      "name": "jhon",
+      "Ar_name": "جون",
+      "grade": "A+",
+      "class": "10B",
+      "attendance": 95,
+      "gpa": 3.6,
+      "email": ""
+    },
+    {
+      "id": "2a59",
+      "name": "jhon",
+      "Ar_name": "جون",
+      "grade": "A+",
+      "class": "10A",
+      "attendance": 80,
+      "gpa": 2.8,
+      "email": ""
+    },
+    {
+      "id": "345d",
+      "name": "Ahmed ali",
+      "Ar_name": "احمد",
+      "grade": "A-",
+      "class": "10D",
+      "attendance": 80,
+      "gpa": 3.5,
+      "email": ""
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Dr. Robert Johnson",
+      "Ar_name": "د. روبرت جونسون",
+      "subject": "Science",
+      "Ar_subject": "الرياضيات",
+      "email": "r.johnson@school.edu",
+      "phone": "",
+      "experience": 15,
+      "classes": 5,
+      "students": 120,
+      "qualification": "Certification",
+      "id": "1"
+    },
+    {
+      "name": "Prof. Emily Davis",
+      "Ar_name": "أ. إيميلي ديفيس",
+      "subject": "Science",
+      "Ar_subject": "العلوم",
+      "email": "e.davis@school.edu",
+      "phone": "",
+      "experience": 12,
+      "classes": 4,
+      "students": 95,
+      "qualification": "Masters",
+      "id": "2"
+    },
+    {
+      "name": "Ms. Jennifer Wilson",
+      "Ar_name": "آنسة جينيفر ويلسون",
+      "subject": "English",
+      "Ar_subject": "الإنجليزية",
+      "email": "j.wilson@school.edu",
+      "phone": "",
+      "experience": 8,
+      "classes": 6,
+      "students": 145,
+      "qualification": "PhD",
+      "id": "3"
+    },
+    {
+      "name": "Mr. David Martinez",
+      "Ar_name": "سيد ديفيد مارتينيز",
+      "subject": "History",
+      "Ar_subject": "التاريخ",
+      "email": "d.martinez@school.edu",
+      "phone": "",
+      "experience": 10,
+      "classes": 4,
+      "students": 100,
+      "qualification": "Masters",
+      "id": "4"
+    },
+    {
+      "name": "Mrs. Sarah Anderson",
+      "Ar_name": "سيدة سارة أندرسون",
+      "subject": "Arts",
+      "Ar_subject": "الفن",
+      "email": "s.anderson@school.edu",
+      "phone": "",
+      "experience": 6,
+      "classes": 3,
+      "students": 75,
+      "qualification": "Diploma",
+      "id": "5"
+    },
+    {
+      "id": "4ebf",
+      "name": "ayat saber",
+      "Ar_name": "ايات صابر",
+      "subject": "Science",
+      "Ar_subject": "Science",
+      "email": "ayat@gmail.com",
+      "phone": "01127237646",
+      "experience": 15,
+      "classes": 6,
+      "students": 100,
+      "qualification": "PhD"
+    },
+    {
+      "id": "8aca",
+      "name": "ahmed",
+      "Ar_name": "احمد",
+      "subject": "Mathematics",
+      "Ar_subject": "Mathematics",
+      "email": "ahmed@gmail.com",
+      "phone": "",
+      "experience": 15,
+      "classes": 5,
+      "students": 100,
+      "qualification": "Bachelors"
+    }
+  ],
+  "news": [
+    {
+      "id": "1",
+      "title": "Annual Sports Day Successfully Concluded",
+      "arTitle": "اختتام يوم الرياضة السنوي بنجاح",
+      "excerpt": "Our school's annual sports day was a grand success with over 500 participants competing in various events.",
+      "arExcerpt": "كان يوم الرياضة السنوي لمدرستنا نجاحًا كبيرًا مع مشاركة أكثر من 500 مشارك في فعاليات متنوعة.",
+      "content": "The annual sports day held on December 15, 2024, was a resounding success. Students from all grades participated enthusiastically in various sporting events including track and field, basketball, volleyball, and swimming competitions. The event was graced by local sports personalities who encouraged students to pursue excellence in both academics and sports. Special recognition was given to outstanding performers who broke previous records. The day concluded with an award ceremony where medals and certificates were distributed to winners and participants.",
+      "arContent": "كان يوم الرياضة السنوي الذي أقيم في 15 ديسمبر 2024 نجاحًا باهرًا. شارك طلاب من جميع الصفوف بحماس في أحداث رياضية متنوعة شملت سباقات المضمار والميدان وكرة السلة والكرة الطائرة ومسابقات السباحة. حضر الحدث شخصيات رياضية محلية شجعت الطلاب على السعي للتميز في كل من الأكاديميات والرياضة. تم منح اعتراف خاص للأداء المتميز الذي حطم الأرقام القياسية السابقة. اختتم اليوم بحفل توزيع الجوائز حيث تم توزيع الميداليات والشهادات على الفائزين والمشاركين.",
+      "date": "2024-12-15",
+      "author": "Admin Team",
+      "arAuthor": "فريق الإدارة",
+      "category": "Events",
+      "arCategory": "الفعاليات",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800"
+    },
+    {
+      "id": "2",
+      "title": "New Science Lab Inauguration",
+      "arTitle": "افتتاح مختبر العلوم الجديد",
+      "excerpt": "State-of-the-art science laboratory equipped with modern equipment and technology for enhanced learning.",
+      "arExcerpt": "مختبر علوم متطور مجهز بأحدث المعدات والتقنيات لتعزيز التعلم.",
+      "content": "We are thrilled to announce the inauguration of our new state-of-the-art science laboratory on December 10, 2024. The lab features cutting-edge equipment including digital microscopes, spectrophotometers, and advanced chemistry apparatus. This facility will enable students to conduct sophisticated experiments and develop practical skills essential for their scientific pursuits. The lab also includes a dedicated safety section and interactive learning modules. Our science faculty has undergone specialized training to maximize the potential of these new resources.",
+      "arContent": "يسعدنا أن نعلن عن افتتاح مختبر العلوم المتطور الجديد في 10 ديسمبر 2024. يتميز المختبر بمعدات متطورة تشمل المجاهر الرقمية والمقاييس الطيفية وأجهزة الكيمياء المتقدمة. سيمكن هذا المرفق الطلاب من إجراء تجارب متطورة وتطوير المهارات العملية الأساسية لمتابعاتهم العلمية. يشمل المختبر أيضًا قسمًا مخصصًا للسلامة ووحدات تعليمية تفاعلية. خضع أعضاء هيئة التدريس في العلوم لتدريبات متخصصة لتعظيم إمكانات هذه الموارد الجديدة.",
+      "date": "2024-12-10",
+      "author": "Science Department",
+      "arAuthor": "قسم العلوم",
+      "category": "Infrastructure",
+      "arCategory": "البنية التحتية",
+      "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800"
+    },
+    {
+      "id": "3",
+      "title": "Students Excel in National Mathematics Olympiad",
+      "arTitle": "تميز الطلاب في الأولمبياد الوطني للرياضيات",
+      "excerpt": "Five of our students secured top positions in the prestigious National Mathematics Olympiad competition.",
+      "arExcerpt": "حصل خمسة من طلابنا على مراكز متقدمة في مسابقة الأولمبياد الوطني المرموقة للرياضيات.",
+      "content": "We are proud to announce that five students from our school have achieved remarkable success in the National Mathematics Olympiad held last month. Emma Johnson secured first place in the senior category, while Michael Chen and Sarah Williams secured second and third positions respectively. The junior category saw outstanding performances from our students as well. This achievement reflects the dedication of our students and the quality of mathematics education provided at our institution. A special felicitation ceremony will be held next week to honor these achievers.",
+      "arContent": "نفخر بإعلان أن خمسة طلاب من مدرستنا حققوا نجاحًا ملحوظًا في الأولمبياد الوطني للرياضيات الذي أقيم الشهر الماضي. حصلت إيما جونسون على المركز الأول في فئة كبار السن، بينما حصل مايكل تشين وسارة ويليامز على المركزين الثاني والثالث على التوالي. شهدت فئة الصغار أداءً متميزًا من طلابنا أيضًا. يعكس هذا الإنجاج تفاني طلابنا وجودة تعليم الرياضيات المقدم في مؤسستنا. سيعقد حفل تكريم خاص الأسبوع المقبل لتكريم هؤلاء المتفوقين.",
+      "date": "2024-12-05",
+      "author": "Academic Team",
+      "arAuthor": "الفريق الأكاديمي",
+      "category": "Achievements",
+      "arCategory": "الإنجازات",
+      "image": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800"
+    },
+    {
+      "id": "4",
+      "title": "Winter Break Schedule Announced",
+      "arTitle": "إعلان جدول العطلة الشتوية",
+      "excerpt": "School will observe winter break from December 24, 2024, to January 5, 2025. Classes resume on January 6, 2025.",
+      "arExcerpt": "ستلاحظ المدرسة عطلة شتوية من 24 ديسمبر 2024 إلى 5 يناير 2025. تستأنف الفصول في 6 يناير 2025.",
+      "content": "The school administration has announced the winter break schedule for the academic year 2024-25. Classes will be suspended from December 24, 2024, and will resume on January 6, 2025. During this period, the school office will remain closed except for emergency situations. Parents are advised to ensure that students complete their holiday homework and utilize this time for revision and recreational activities. The school library will be open for students who wish to borrow books. We wish everyone a joyful and restful holiday season.",
+      "arContent": "أعلنت إدارة المدرسة جدول العطلة الشتوية للعام الدراسي 2024-25. سيتم تعليق الفصول من 24 ديسمبر 2024، وستستأنف في 6 يناير 2025. خلال هذه الفترة، سيظل مكتب المدرسة مغلقًا باستثناء حالات الطوارئ. ينصح أولياء الأمور بضمان إكمال الطلاب لواجباتهم العطلية واستخدام هذا الوقت للمراجعة والأنشطة الترفيهية. ستظل مكتبة المدرسة مفتوحة للطلاب الذين يرغبون في استعارة الكتب. نتمنى للجميع موسم عطلات سعيد ومريح.",
+      "date": "2024-12-01",
+      "author": "Administration",
+      "arAuthor": "الإدارة",
+      "category": "Announcements",
+      "arCategory": "الإعلانات",
+      "image": "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=800"
+    }
+  ],
+  "team": [
+    {
+      "id": "1",
+      "name": "Dr. Patricia Anderson",
+      "Role": "Leadership",
+      "position": "Principal",
+      "email": "p.anderson@school.edu",
+      "phone": "+1 (555) 123-4567",
+      "bio": "With over 25 years of experience in education, Dr. Anderson leads our institution with vision and dedication.",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400"
+    },
+    {
+      "id": "2",
+      "name": "Mr. James Thompson",
+      "Role": "Leadership",
+      "position": "Vice Principal",
+      "email": "j.thompson@school.edu",
+      "phone": "+1 (555) 123-4568",
+      "bio": "Mr. Thompson oversees academic programs and ensures excellence in curriculum delivery.",
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400"
+    },
+    {
+      "id": "3",
+      "name": "Ms. Linda Martinez",
+      "Role": "Leadership",
+      "position": "Academic Coordinator",
+      "email": "l.martinez@school.edu",
+      "phone": "+1 (555) 123-4569",
+      "bio": "Ms. Martinez coordinates all academic activities and maintains high educational standards.",
+      "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400"
+    },
+    {
+      "id": "4",
+      "name": "Mr. Robert Williams",
+      "Role": "Member",
+      "position": "Sports Director",
+      "email": "r.williams@school.edu",
+      "phone": "+1 (555) 123-4570",
+      "bio": "A former athlete, Mr. Williams manages all sports activities and physical education programs.",
+      "image": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=400"
+    },
+    {
+      "id": "5",
+      "name": "Dr. Susan Clark",
+      "Role": "Member",
+      "position": "School Counselor",
+      "email": "s.clark@school.edu",
+      "phone": "+1 (555) 123-4571",
+      "bio": "Dr. Clark provides guidance and counseling services to help students achieve their full potential.",
+      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400"
+    },
+    {
+      "id": "6",
+      "name": "Mr. David Lee",
+      "Role": "Member",
+      "position": "IT Director",
+      "email": "d.lee@school.edu",
+      "phone": "+1 (555) 123-4572",
+      "bio": "Mr. Lee manages all technology infrastructure and digital learning initiatives.",
+      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400"
+    },
+    {
+      "id": "7",
+      "name": "Ms. Emily Johnson",
+      "Role": "Member",
+      "position": "HR Manager",
+      "email": "e.johnson@school.edu",
+      "phone": "+1 (555) 123-4573",
+      "bio": "Ms. Johnson manages recruitment, staff relations, and professional development.",
+      "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400"
+    },
+    {
+      "id": "8",
+      "name": "Mr. Michael Brown",
+      "Role": "Member",
+      "position": "Finance Manager",
+      "email": "m.brown@school.edu",
+      "phone": "+1 (555) 123-4574",
+      "bio": "Mr. Brown oversees budgeting, payroll, and financial planning.",
+      "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400"
+    },
+    {
+      "id": "9",
+      "name": "Ms. Sophia Wilson",
+      "Role": "Member",
+      "position": "Admissions Officer",
+      "email": "s.wilson@school.edu",
+      "phone": "+1 (555) 123-4575",
+      "bio": "Ms. Wilson manages student admissions and enrollment processes.",
+      "image": "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?w=400"
+    },
+    {
+      "id": "10",
+      "name": "Mr. Daniel Harris",
+      "Role": "Member",
+      "position": "Facilities Manager",
+      "email": "d.harris@school.edu",
+      "phone": "+1 (555) 123-4576",
+      "bio": "Mr. Harris ensures the school environment is safe and well-maintained.",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400"
+    },
+    {
+      "id": "11",
+      "name": "Ms. Olivia Green",
+      "Role": "Member",
+      "position": "Student Affairs Officer",
+      "email": "o.green@school.edu",
+      "phone": "+1 (555) 123-4577",
+      "bio": "Ms. Green supports student wellbeing and engagement initiatives.",
+      "image": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400"
+    },
+    {
+      "id": "12",
+      "name": "Mr. Ethan Miller",
+      "Role": "Member",
+      "position": "Library Coordinator",
+      "email": "e.miller@school.edu",
+      "phone": "+1 (555) 123-4578",
+      "bio": "Mr. Miller manages library resources and learning materials.",
+      "image": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400"
+    },
+    {
+      "id": "13",
+      "name": "Ms. Chloe Adams",
+      "Role": "Member",
+      "position": "Communications Officer",
+      "email": "c.adams@school.edu",
+      "phone": "+1 (555) 123-4579",
+      "bio": "Ms. Adams handles school communications and public relations.",
+      "image": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400"
+    }
+  ],
+  "resources": [
+    {
+      "id": "1",
+      "enTitle": "Getting Started with EduManage",
+      "arTitle": "البدء مع EduManage",
+      "enDescription": "Learn the basics of navigating the EduManage platform and accessing key features.",
+      "arDescription": "تعلّم أساسيات التنقل في منصة EduManage والوصول إلى الميزات الرئيسية.",
+      "duration": "5:30",
+      "category": "Basics",
+      "Arcategory": "أساسيات",
+      "videoUrl": "https://www.youtube.com/embed/7TGgcnhQWLc",
+      "thumbnail": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=400"
+    },
+    {
+      "id": "2",
+      "enTitle": "Student Dashboard Overview",
+      "arTitle": "نظرة عامة على لوحة الطلاب",
+      "enDescription": "Comprehensive guide to understanding and utilizing the student dashboard features.",
+      "arDescription": "دليل شامل لفهم واستخدام ميزات لوحة الطلاب.",
+      "duration": "8:15",
+      "category": "Student Portal",
+      "Arcategory": "بوابة الطلاب",
+      "videoUrl": "https://www.youtube.com/embed/7TGgcnhQWLc",
+      "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400"
+    },
+    {
+      "id": "3",
+      "enTitle": "Teacher Dashboard Features",
+      "arTitle": "ميزات لوحة المعلمين",
+      "enDescription": "Explore all the tools available in the teacher dashboard for effective classroom management.",
+      "arDescription": "استكشاف جميع الأدوات المتاحة في لوحة المعلمين لإدارة الصفوف بفعالية.",
+      "duration": "10:45",
+      "category": "Teacher Portal",
+      "Arcategory": "بوابة المعلمين",
+      "videoUrl": "https://www.youtube.com/embed/7TGgcnhQWLc",
+      "thumbnail": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400"
+    },
+    {
+      "id": "4",
+      "enTitle": "Attendance Management",
+      "arTitle": "إدارة الحضور",
+      "enDescription": "Learn how to track and manage student attendance efficiently using our system.",
+      "arDescription": "تعلّم كيفية تتبع وإدارة حضور الطلاب بكفاءة باستخدام نظامنا.",
+      "duration": "6:20",
+      "category": "Features",
+      "Arcategory": "مميزات",
+      "videoUrl": "https://www.youtube.com/embed/7TGgcnhQWLc",
+      "thumbnail": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400"
+    },
+    {
+      "id": "5",
+      "enTitle": "Generating Reports and Analytics",
+      "arTitle": "إنشاء التقارير والتحليلات",
+      "enDescription": "Master the art of creating detailed reports and understanding analytics dashboards.",
+      "arDescription": "أتقن فن إنشاء التقارير التفصيلية وفهم لوحات تحليلات البيانات.",
+      "duration": "12:00",
+      "category": "Advanced",
+      "Arcategory": "متقدم",
+      "videoUrl": "https://www.youtube.com/embed/7TGgcnhQWLc",
+      "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400"
+    },
+    {
+      "id": "6",
+      "enTitle": "Communication Tools",
+      "arTitle": "أدوات التواصل",
+      "enDescription": "Discover how to use built-in communication features to connect with students and parents.",
+      "arDescription": "اكتشف كيفية استخدام ميزات التواصل المدمجة للتواصل مع الطلاب وأولياء الأمور.",
+      "duration": "7:30",
+      "category": "Features",
+      "Arcategory": "مميزات",
+      "videoUrl": "https://www.youtube.com/embed/7TGgcnhQWLc",
+      "thumbnail": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400"
+    }
+  ],
+  "performanceData": [
+    {
+      "subject": "Math",
+      "Ar_subject": "الرياضيات",
+      "average": 85,
+      "id": "1285"
+    },
+    {
+      "subject": "Science",
+      "Ar_subject": "العلوم",
+      "average": 78,
+      "id": "ae83"
+    },
+    {
+      "subject": "English",
+      "Ar_subject": "الإنجليزية",
+      "average": 92,
+      "id": "72a2"
+    },
+    {
+      "subject": "History",
+      "Ar_subject": "التاريخ",
+      "average": 88,
+      "id": "beb4"
+    },
+    {
+      "subject": "Arts",
+      "Ar_subject": "الفن",
+      "average": 95,
+      "id": "7141"
+    }
+  ],
+  "gradeDistribution": [
+    {
+      "name": "A",
+      "value": 30,
+      "id": "36f8"
+    },
+    {
+      "name": "B",
+      "value": 40,
+      "id": "bfda"
+    },
+    {
+      "name": "C",
+      "value": 20,
+      "id": "b7ee"
+    },
+    {
+      "name": "D",
+      "value": 8,
+      "id": "0ce2"
+    },
+    {
+      "name": "F",
+      "value": 2,
+      "id": "10f5"
+    }
+  ],
+  "attendanceTrend": [
+    {
+      "month": "Jan",
+      "rate": 92,
+      "id": "6b4c"
+    },
+    {
+      "month": "Feb",
+      "rate": 89,
+      "id": "b5e6"
+    },
+    {
+      "month": "Mar",
+      "rate": 94,
+      "id": "7ae9"
+    },
+    {
+      "month": "Apr",
+      "rate": 91,
+      "id": "7d5b"
+    },
+    {
+      "month": "May",
+      "rate": 95,
+      "id": "d5e6"
+    },
+    {
+      "month": "Jun",
+      "rate": 93,
+      "id": "bde8"
+    }
+  ]
+}
